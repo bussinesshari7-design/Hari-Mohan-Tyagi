@@ -1,0 +1,125 @@
+{
+  "theme": "hybrid_corporate (Dark Hero/Footer, Light Content)",
+  "archetype": "Archetype 5 (Luxury/Premium Corporate B2B)",
+  "typography": {
+    "fonts": {
+      "headings": "Outfit",
+      "body": "Plus Jakarta Sans",
+      "mono": "IBM Plex Mono"
+    },
+    "hierarchy": {
+      "h1": "text-4xl sm:text-5xl lg:text-6xl font-bold tracking-tight text-white",
+      "h2": "text-2xl sm:text-3xl lg:text-4xl font-bold tracking-tight",
+      "h3": "text-xl sm:text-2xl font-semibold",
+      "body": "text-base leading-relaxed text-slate-600 dark:text-slate-300",
+      "labels": "text-sm font-semibold uppercase tracking-[0.2em] text-gold-500"
+    }
+  },
+  "colors": {
+    "background": "#FFFFFF",
+    "surface": "#F8FAFC",
+    "surface_dark": "#0B192C",
+    "primary_dark": "#0B192C",
+    "primary": "#1E3E62",
+    "primary_light": "#3A5F8A",
+    "accent_gold": "#D4AF37",
+    "accent_gold_hover": "#B5952F",
+    "text_dark": "#0F172A",
+    "text_light": "#F8FAFC",
+    "text_muted": "#64748B",
+    "border": "#E2E8F0",
+    "border_dark": "#1E293B"
+  },
+  "spacing_and_layout": {
+    "section_padding": "py-24 md:py-32",
+    "container": "max-w-7xl mx-auto px-6 lg:px-8",
+    "border_radius": {
+      "buttons": "rounded-md",
+      "cards": "rounded-xl",
+      "badges": "rounded-full"
+    },
+    "grid_strategy": {
+      "products": "grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8",
+      "services": "grid grid-cols-1 md:grid-cols-2 gap-12 lg:gap-16 items-center",
+      "bento_hero": "grid grid-cols-1 lg:grid-cols-12 gap-8"
+    }
+  },
+  "components": {
+    "navigation": {
+      "style": "Sticky header (z-50), backdrop-blur-xl bg-white/90 border-b border-border",
+      "links": "text-sm font-medium text-slate-700 hover:text-primary transition-colors",
+      "cta": "bg-primary text-white hover:bg-primary_dark rounded-md px-5 py-2.5 text-sm font-semibold"
+    },
+    "hero": {
+      "background": "bg-primary_dark overflow-hidden relative",
+      "layout": "Grid 12-col. Left (span 7): Text content. Right (span 5): High-quality machinery image",
+      "badge": "23+ Years Experience badge - glassmorphism effect (bg-white/10 backdrop-blur-md border border-white/20 text-gold-500)",
+      "cta_primary": "bg-accent_gold text-primary_dark hover:bg-accent_gold_hover px-8 py-4 rounded-md font-bold text-lg",
+      "cta_secondary": "border border-white/30 text-white hover:bg-white/10 px-8 py-4 rounded-md font-semibold text-lg"
+    },
+    "brand_logos": {
+      "background": "bg-white border-b border-border py-12",
+      "style": "Flex row, justify-between, items-center, gap-8 overflow-x-auto opacity-60 grayscale hover:grayscale-0 transition-all duration-300"
+    },
+    "featured_products": {
+      "background": "bg-surface",
+      "card_style": "bg-white p-6 rounded-xl border border-border hover:shadow-lg hover:-translate-y-1 transition-all duration-300",
+      "image_container": "aspect-[4/3] bg-slate-100 rounded-lg mb-6 overflow-hidden flex items-center justify-center",
+      "button": "text-primary font-semibold flex items-center gap-2 group-hover:text-accent_gold transition-colors"
+    },
+    "services": {
+      "background": "bg-primary_dark text-white",
+      "layout": "Alternating grid (Text left / Image right, then reversed) or Bento Grid",
+      "card_style": "bg-white/5 border border-white/10 p-8 rounded-xl backdrop-blur-sm",
+      "icon_color": "text-accent_gold"
+    },
+    "testimonials": {
+      "background": "bg-white",
+      "card_style": "p-8 rounded-xl bg-surface border border-border relative",
+      "quote_icon": "absolute top-6 right-6 text-accent_gold/20 text-6xl font-serif leading-none"
+    },
+    "faq": {
+      "background": "bg-surface",
+      "component": "Shadcn Accordion",
+      "style": "bg-white rounded-xl border border-border px-6"
+    },
+    "contact_section": {
+      "background": "bg-white",
+      "layout": "2 columns. Left: Contact info + Map. Right: Shadcn Form",
+      "form_style": "bg-surface p-8 rounded-xl border border-border"
+    },
+    "footer": {
+      "background": "bg-primary_dark pt-20 pb-10 border-t-4 border-accent_gold",
+      "text": "text-slate-300 text-sm",
+      "headings": "text-white font-semibold text-lg mb-6"
+    },
+    "floating_buttons": {
+      "position": "fixed bottom-6 right-6 flex flex-col gap-3 z-50",
+      "whatsapp": "bg-[#25D366] text-white p-4 rounded-full shadow-lg hover:scale-110 transition-transform",
+      "call": "bg-accent_gold text-primary_dark p-4 rounded-full shadow-lg hover:scale-110 transition-transform"
+    }
+  },
+  "motion_and_interactions": {
+    "hover_states": "Buttons and links must have defined hover states with color transitions. Cards lift -translate-y-1 with shadow-lg.",
+    "scroll_animations": "Use simple stagger fade-ins for product grids and service lists.",
+    "focus_states": "focus:ring-2 focus:ring-accent_gold focus:outline-none focus:ring-offset-2"
+  },
+  "image_urls": {
+    "hero_machinery": "https://images.unsplash.com/photo-1721830834983-f111ad63dbf4?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA1NjZ8MHwxfHNlYXJjaHwyfHxvZmZpY2UlMjBwcmludGVyJTIwY29waWVyJTIwbWFjaGluZXxlbnwwfHx8fDE3ODEyMzYwNzF8MA&ixlib=rb-4.1.0&q=85",
+    "product_printers": "https://images.unsplash.com/photo-1650094980833-7373de26feb6?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA1NjZ8MHwxfHNlYXJjaHwxfHxvZmZpY2UlMjBwcmludGVyJTIwY29waWVyJTIwbWFjaGluZXxlbnwwfHx8fDE3ODEyMzYwNzF8MA&ixlib=rb-4.1.0&q=85",
+    "product_projectors": "https://images.unsplash.com/photo-1761388559873-40bfb05f39e8?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2ODh8MHwxfHNlYXJjaHw0fHxwcm9qZWN0b3IlMjBjb25mZXJlbmNlJTIwcm9vbXxlbnwwfHx8fDE3ODEyMzYwNzF8MA&ixlib=rb-4.1.0&q=85",
+    "services_maintenance": "https://images.unsplash.com/photo-1666101041092-468eb2818c87?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA1NjZ8MHwxfHNlYXJjaHwzfHxvZmZpY2UlMjBwcmludGVyJTIwY29waWVyJTIwbWFjaGluZXxlbnwwfHx8fDE3ODEyMzYwNzF8MA&ixlib=rb-4.1.0&q=85"
+  },
+  "instructions_to_main_agent": [
+    "Strictly follow the color palette. Blue (#0B192C) and Gold (#D4AF37) are the primary theme drivers. Do not use generic purple/indigo.",
+    "For brand logos (RISO, Konica Minolta, Kyocera, Vivitek, BenQ, Epson), use text with a strong font (like 'Outfit' font-black) or standard SVGs if available. Do not use generic placeholders like 'via.placeholder.com'.",
+    "Implement the '23+ Years Experience' badge in the Hero section prominently.",
+    "Use Shadcn UI components for Accordion (FAQ) and Forms (Contact).",
+    "Ensure all interactive elements have data-testid attributes (e.g., data-testid='hero-cta-button').",
+    "Add lucide-react icons for services and product features (e.g., Wrench for AMC, Printer for Copiers, Phone for Contact).",
+    "Keep spacing generous (py-24 or py-32) for desktop to maintain the premium corporate feel.",
+    "Configure Tailwind config to include the specified colors (primary_dark, accent_gold, etc.) and fonts.",
+    "Use React Hook Form + Zod for the Contact Form validation.",
+    "Use standard HTML/Tailwind for the Hero layout to allow deep customization, avoiding generic Shadcn cards for the hero."
+  ]
+}
